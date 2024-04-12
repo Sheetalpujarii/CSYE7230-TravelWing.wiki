@@ -56,6 +56,20 @@ We can view the saved itineraries
 
 ![Screenshot 2024-04-12 095947](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/141e4c3f-b136-448f-bb0d-7888395260aa)
 
+You can hit on send mail, to receive the info as a pdf
+
+![Screenshot 2024-04-12 121727](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/03238e6d-72b0-4680-856d-5a7fe41f58ce)
+
+You will receive the following kind of email
+
+
+![Screenshot 2024-04-12 121433](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/e7b4b511-92b3-40a4-bc07-10e1a7dc2f1d)
+
+with the below content in the pdf format
+
+![Screenshot 2024-04-12 121450](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/27951839-299f-4435-af5c-4072d9b11737)
+
+
 And, you can also go through our About page
 
 ![Screenshot 2024-04-12 100024](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/272bc00b-094e-4035-9572-6bc1ce79c13a)
