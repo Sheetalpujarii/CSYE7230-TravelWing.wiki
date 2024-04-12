@@ -15,6 +15,17 @@ Welcome to **Travel Wing** – your one-stop solution for all your travel needs!
 ## Installation (Travelwing)
 Since Travel Wing is a web app, using it is super simple and installation-free! Simply navigate to our code repo [here](https://github.com/Sheetalpujarii/CSYE7230-TravelWing) and follow the steps below to get started from Readme.md.
 
+Getting Started
+Once on the webpage, you will be on the landing page, where you need to select explore
+
+
+
+
+
+
+
+
+
 ## Our Mission
 
 At **Travel Wing**, our mission is to simplify the travel planning process and make it accessible to everyone. Whether you're a seasoned globetrotter or a first-time traveler, we're here to support you every step of the way. With our user-friendly platform and comprehensive features, you can focus on what matters most – creating unforgettable travel experiences.
