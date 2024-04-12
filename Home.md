@@ -12,6 +12,9 @@ Welcome to **Travel Wing** – your one-stop solution for all your travel needs!
 
 - **Email Itinerary**: Once you've finalized your travel plans, you can easily share your itinerary with friends, family, or travel companions via email. Simply select the itinerary you want to send, and we'll take care of the rest.
 
+## Installation (Travelwing)
+Since Travel Wing is a web app, using it is super simple and installation-free! Simply navigate to our code repo [here](https://github.com/Sheetalpujarii/CSYE7230-TravelWing) and follow the steps below to get started from Readme.md.
+
 ## Our Mission
 
 At **Travel Wing**, our mission is to simplify the travel planning process and make it accessible to everyone. Whether you're a seasoned globetrotter or a first-time traveler, we're here to support you every step of the way. With our user-friendly platform and comprehensive features, you can focus on what matters most – creating unforgettable travel experiences.
