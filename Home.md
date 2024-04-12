@@ -52,7 +52,7 @@ On clicking the select flight, we will be redirected to the Skyscanner link
 
 ![Screenshot 2024-04-12 100312](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/d187b8d5-18cb-4cdd-b217-9b912cfb7228)
 
-We can view the saved itineraries
+We can view the saved itineraries, with date, source and destination filters
 
 ![Screenshot 2024-04-12 095947](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/141e4c3f-b136-448f-bb0d-7888395260aa)
 
