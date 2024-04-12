@@ -49,9 +49,13 @@ Then in the itineraries we have three tabs, first tab on provide source, destina
 ![Screenshot 2024-04-12 095910](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/b1f7c90f-3650-4cd8-a95c-6e8fdeb529ef)
 
 
+![Screenshot 2024-04-12 100312](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/d187b8d5-18cb-4cdd-b217-9b912cfb7228)
+
 ![Screenshot 2024-04-12 095947](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/141e4c3f-b136-448f-bb0d-7888395260aa)
 
 ![Screenshot 2024-04-12 100024](https://github.com/Sheetalpujarii/CSYE7230-TravelWing/assets/62785078/272bc00b-094e-4035-9572-6bc1ce79c13a)
+
+
 ## Our Mission
 
 
